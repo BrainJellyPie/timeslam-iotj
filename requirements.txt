@@ -1,0 +1,15 @@
+# Python 3.13. The versions are those used for the results.
+numpy==2.5.3
+scipy==1.18.1
+pandas==2.3.3
+matplotlib==3.11.2
+# only for the comparison methods GNNSync, TS2Vec, SoftCLT, Mantis, and the contrastive network
+torch==2.16.0
+torch-geometric==2.8.1
+torch-geometric-signed-directed==1.2.0
+mantis-tsfm==1.1.0
+scikit-learn==1.9.1
+networkx==3.7
+tqdm==4.70.2
+latextable==1.0.1
+texttable==1.7.6

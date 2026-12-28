@@ -1,0 +1,20 @@
+# compiled kernels, Python caches, and environments
+*.so
+__pycache__/
+*.pyc
+venv/
+.venv/
+# raw data, derived data, and third-party code
+.cache/*
+!.cache/data/
+.cache/data/*
+!.cache/data/.gitkeep
+!.cache/repos/
+.cache/repos/*
+!.cache/repos/.gitkeep
+# results; the two setting files are part of the code
+results_ts/*
+!results_ts/tuned.json
+!results_ts/seqrec_tuned.json
+tables/
+figures/*.pdf

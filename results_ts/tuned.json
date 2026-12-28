@@ -1,0 +1,80 @@
+{
+ "greedy": {
+  "mino_h": 3.0,
+  "neff": 1.0
+ },
+ "mst": {
+  "mino_h": 12.0,
+  "neff": 1.0
+ },
+ "ncc": {},
+ "dtw": {},
+ "clim": {},
+ "greedy+": {
+  "mino_h": 3.0,
+  "neff": 1.0
+ },
+ "mst+": {
+  "mino_h": 12.0,
+  "neff": 1.0
+ },
+ "ncc+": {
+  "temp": 100.0
+ },
+ "dtw+": {
+  "temp": 30.0
+ },
+ "clim+": {
+  "temp": 30.0
+ },
+ "transync": {
+  "q": 0.99,
+  "kn": 1,
+  "mino_h": 24.0,
+  "neff": 4.0
+ },
+ "cemp": {
+  "q": 0.99,
+  "kn": 1,
+  "mino_h": 24.0,
+  "neff": 4.0
+ },
+ "gnnsync": {
+  "q": 0.997,
+  "kn": 3,
+  "mino_h": 8.0,
+  "neff": 4.0
+ },
+ "ts2vec": {
+  "mino_h": 8.0,
+  "centre": "node"
+ },
+ "ts2vec+": {
+  "mino_h": 8.0,
+  "centre": "boot"
+ },
+ "softclt": {
+  "mino_h": 8.0,
+  "centre": "node"
+ },
+ "softclt+": {
+  "mino_h": 8.0,
+  "centre": "boot"
+ },
+ "mantis": {
+  "mino_h": 8.0,
+  "centre": "node"
+ },
+ "mantis+": {
+  "mino_h": 8.0,
+  "centre": "node"
+ },
+ "supervised": {
+  "mino_h": 8.0,
+  "centre": null
+ },
+ "supervised+": {
+  "mino_h": 8.0,
+  "centre": "node"
+ }
+}
